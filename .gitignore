@@ -4,6 +4,10 @@ npm-debug.log*
 
 # DNSControl / Secrets
 creds.json
+# The root creds.json is the tracked provider template: every credential in it
+# is a $ENV_VAR reference resolved at run time. Keep it that way; real values
+# never go in this file. creds.json anywhere else stays ignored.
+!/creds.json
 *.local.js
 
 # OS files
